@@ -1,0 +1,13 @@
+{
+  "dataset": "Supermarket S/4HANA migration demo",
+  "synthetic": true,
+  "files": {
+    "product_master.csv": 1200,
+    "inventory_stock.csv": 3000,
+    "customer_master.csv": 5500,
+    "sales_order_header.csv": 6000,
+    "supplier_master.csv": 250,
+    "sales_order_items.csv": 15000
+  },
+  "total_data_rows": 30950
+}
